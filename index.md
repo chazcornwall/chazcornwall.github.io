@@ -24,7 +24,7 @@ After my PhD, I was fortunate to land a Air Force Science and Technology Fellows
 
 ### Links to some projects
 
-[The Consistency of Symmetric Maximum Likelihood Estimators](https://github.com/chazcornwall/sym_mle_cov_consistency)
+[Online Covariance Validation of Maximum Likelihood Estimation for Nonlinear, Robust Fusion](https://github.com/chazcornwall/sym_mle_cov_consistency)
 
 [IEEE RAL - Can We Get There Faster: Tuning Sample-based Path Planners](https://github.com/chazcornwall/can_we_get_there_faster)
 
